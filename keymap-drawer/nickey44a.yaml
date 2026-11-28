@@ -12,8 +12,8 @@ layers:
   - I
   - O
   - P
-  - ''''
-  - LCTRL
+  - Sft+7
+  - LSHFT
   - A
   - S
   - D
@@ -25,7 +25,7 @@ layers:
   - L
   - ;
   - '-'
-  - LSHFT
+  - LCTRL
   - Z
   - X
   - C
@@ -37,125 +37,118 @@ layers:
   - M
   - ','
   - .
-  - /
-  - '='
-  - BSPC
-  - '1'
+  - ''''
+  - INT1
   - SPACE
+  - BSPC
+  - mo 2
   - '&f13_hold'
   - RET
   - RALT
   '1':
-  - ESCAPE
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
-  - '`'
-  - LEFT WIN
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - LEFT
-  - DOWN
-  - UP
-  - RIGHT
-  - {t: ▽, type: trans}
-  - '~'
-  - {t: ▽, type: trans}
-  - F6
-  - F7
-  - F8
-  - F9
-  - F10
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '['
-  - (
-  - )
-  - ']'
-  - \
-  - {t: ▽, type: trans}
-  - '3'
-  - {type: held}
-  - {t: ▽, type: trans}
-  - '&f13_hold'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  '2':
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '?'
-  - '!'
-  - {t: ▽, type: trans}
-  - '&'
-  - '%'
-  - Sft+;
-  - {t: ▽, type: trans}
-  - '@'
-  - '#'
-  - $
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - LGUI
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - Sft+7
+  - LSHFT
+  - A
+  - S
+  - D
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - ;
+  - '-'
+  - LCTRL
+  - Z
   - X
   - C
   - V
+  - B
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '*'
-  - ^
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - '2'
-  - LANG1
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - N
+  - M
+  - ','
+  - .
+  - ''''
+  - INT1
+  - SPACE
+  - BSPC
+  - mo 2
   - '&f13_hold'
-  - LGUI
-  - LANG2
+  - RET
+  - RALT
+  '2':
+  - '['
+  - Sft+6
+  - Sft+1
+  - INT3
+  - /
+  - INT1
+  - '7'
+  - '8'
+  - '9'
+  - Sft+'
+  - /
+  - RGUI
+  - Sft+4
+  - Sft+3
+  - '='
+  - Sft+=
+  - Sft+[
+  - Sft+INT3
+  - '4'
+  - '5'
+  - '6'
+  - Sft+;
+  - '-'
+  - RSHFT
+  - L
+  - D
+  - S
+  - LEFT
+  - UP
+  - RIGHT
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '1'
+  - '2'
+  - '3'
+  - Sft+-
+  - Sft+5
+  - RCTRL
+  - DOWN
+  - BSPC
+  - mo 2
+  - '&f13_hold'
+  - '0'
+  - RALT
   '3':
-  - BT CLR
   - {t: BT, h: '0'}
   - {t: BT, h: '1'}
   - {t: BT, h: '2'}
   - {t: BT, h: '3'}
+  - {t: BT, h: '4'}
   - {t: BT, h: '4'}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - BT CLR ALL
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - RGUI
+  - BT CLR
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -166,6 +159,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - RSHFT
+  - BT CLR ALL
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '3'
@@ -173,58 +173,58 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {type: held}
-  - {type: held}
-  - {t: ▽, type: trans}
+  - RCTRL
+  - SPACE
+  - BSPC
+  - mo 2
   - '&f13_hold'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - RET
+  - RALT
   '4':
+  - Sft+8
+  - Sft+9
+  - ']'
+  - \
+  - Sft+]
+  - Sft+\
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - RGUI
+  - Sft+2
+  - Sft+7
+  - Sft+[
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - RSHFT
+  - '`'
+  - INT5
+  - INT4
+  - INT2
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - ESC
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '4'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - F11
+  - F12
+  - RCTRL
+  - SPACE
+  - BSPC
+  - mo 2
   - '&f13_hold'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - RET
+  - RALT
   '5':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -237,6 +237,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - RGUI
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -248,8 +249,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - RSHFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -263,13 +263,13 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - RCTRL
+  - SPACE
+  - BSPC
+  - mo 2
   - '&f13_hold'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - RET
+  - RALT
   '6':
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
