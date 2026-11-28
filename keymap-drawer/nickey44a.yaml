@@ -41,7 +41,7 @@ layers:
   - INT1
   - SPACE
   - BSPC
-  - mo 2
+  - '2'
   - '&f13_hold'
   - RET
   - RALT
@@ -86,7 +86,7 @@ layers:
   - INT1
   - SPACE
   - BSPC
-  - mo 2
+  - '2'
   - '&f13_hold'
   - RET
   - RALT
@@ -131,7 +131,7 @@ layers:
   - RCTRL
   - DOWN
   - BSPC
-  - mo 2
+  - {t: '2', type: held}
   - '&f13_hold'
   - '0'
   - RALT
@@ -176,7 +176,7 @@ layers:
   - RCTRL
   - SPACE
   - BSPC
-  - mo 2
+  - '2'
   - '&f13_hold'
   - RET
   - RALT
@@ -221,7 +221,7 @@ layers:
   - RCTRL
   - SPACE
   - BSPC
-  - mo 2
+  - '2'
   - '&f13_hold'
   - RET
   - RALT
@@ -266,7 +266,7 @@ layers:
   - RCTRL
   - SPACE
   - BSPC
-  - mo 2
+  - '2'
   - '&f13_hold'
   - RET
   - RALT
