@@ -80,7 +80,7 @@
 
         layer_2 {
             bindings = <
-&kp LBKT    &kp LS(N6)  &kp LS(N1)  &kp INT3       &kp SLASH     &kp INT1                          &kp N7         &kp N8        &kp N9        &kp LS(SQT)    &kp SLASH   &kp RGUI
+&kp LBKT    &kp LS(N6)  &kp LS(N1)  &kp INT3       &kp SLASH     &kp GRAVE                         &kp N7         &kp N8        &kp N9        &kp LS(SQT)    &kp SLASH   &kp RGUI
 &kp LS(N4)  &kp LS(N3)  &kp EQUAL   &kp LS(EQUAL)  &kp LS(LBKT)  &kp LS(INT3)                      &kp NUMBER_4   &kp NUMBER_5  &kp NUMBER_6  &kp LS(SEMI)   &kp MINUS   &kp RSHFT
 &kp L       &kp D       &kp S       &kp LEFT       &kp UP        &kp RIGHT    &trans    &trans     &kp NUMBER_1   &kp NUMBER_2  &kp NUMBER_3  &kp LS(MINUS)  &kp LS(N5)  &kp RCTRL
                                                    &kp DOWN      &kp BSPC     &mo 2  &f13_hold  &kp N0         &kp RALT
